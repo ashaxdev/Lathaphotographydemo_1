@@ -1,0 +1,1696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Latha Photography – Premium & Luxury Photography Studio in Ambur. Baby Shoots, Events, Portraits & more. Contact: 6381561367">
+<meta name="keywords" content="Latha Photography, baby photoshoot, event photography, portrait photography, Ambur photographer, luxury photography studio">
+<meta name="author" content="Latha Photography">
+<meta property="og:title" content="Latha Photography | Luxury Studio">
+<meta property="og:description" content="Capturing life's most precious moments with artistry and elegance.">
+<meta property="og:type" content="website">
+<title>Latha Photography | Luxury Studio – Ambur</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Raleway:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --white: #ffffff;
+    --off-white: #f8fafc;
+    --pearl: #eef4f9;
+    --ice: #ddeef8;
+    --sky: #b8d8f0;
+    --azure: #7ab8e0;
+    --deep-blue: #2a6fa8;
+    --navy: #1a3a5c;
+    --gold: #c9a96e;
+    --gold-light: #e8d5b0;
+    --text-dark: #1a2b3c;
+    --text-mid: #4a6880;
+    --text-light: #8aabb8;
+    --glass: rgba(255,255,255,0.72);
+    --glass-border: rgba(180,215,240,0.45);
+    --shadow-soft: 0 8px 40px rgba(42,111,168,0.10);
+    --shadow-mid: 0 20px 60px rgba(26,58,92,0.15);
+    --radius: 2px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; font-size: 16px; }
+
+  body {
+    font-family: 'Raleway', sans-serif;
+    background: var(--off-white);
+    color: var(--text-dark);
+    overflow-x: hidden;
+  }
+
+  /* ── NOISE TEXTURE OVERLAY ── */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.4;
+  }
+
+  /* ── NAVIGATION ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.4rem 4vw;
+    background: rgba(248,250,252,0.88);
+    backdrop-filter: blur(18px) saturate(1.4);
+    border-bottom: 1px solid var(--glass-border);
+    transition: padding 0.3s;
+  }
+  nav.scrolled { padding: 0.8rem 4vw; }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-decoration: none;
+  }
+  .logo-icon {
+    width: 38px; height: 38px;
+    background: var(--navy);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .logo-icon svg { width: 20px; height: 20px; fill: var(--gold); }
+  .logo-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: var(--navy);
+    letter-spacing: 0.05em;
+    line-height: 1;
+  }
+  .logo-text span { display: block; font-size: 0.6rem; font-weight: 300; letter-spacing: 0.25em; color: var(--gold); text-transform: uppercase; margin-top: 2px; }
+
+  .nav-links {
+    display: flex;
+    gap: 2.5rem;
+    list-style: none;
+  }
+  .nav-links a {
+    font-size: 0.7rem;
+    font-weight: 400;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--text-mid);
+    text-decoration: none;
+    transition: color 0.3s;
+    position: relative;
+  }
+  .nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -3px; left: 0; right: 100%;
+    height: 1px;
+    background: var(--gold);
+    transition: right 0.3s;
+  }
+  .nav-links a:hover { color: var(--navy); }
+  .nav-links a:hover::after { right: 0; }
+
+  .nav-cta {
+    background: var(--navy);
+    color: var(--white) !important;
+    padding: 0.55rem 1.4rem;
+    letter-spacing: 0.18em !important;
+    transition: background 0.3s, transform 0.2s !important;
+  }
+  .nav-cta::after { display: none !important; }
+  .nav-cta:hover { background: var(--deep-blue) !important; transform: translateY(-1px); }
+
+  /* Hamburger */
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+  .hamburger span { display: block; width: 24px; height: 1.5px; background: var(--navy); transition: all 0.3s; }
+  .hamburger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+  .hamburger.open span:nth-child(2) { opacity: 0; }
+  .hamburger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+  .mobile-menu {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: var(--off-white);
+    z-index: 999;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2.5rem;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a { font-size: 1.6rem; font-family: 'Cormorant Garamond', serif; color: var(--navy); text-decoration: none; letter-spacing: 0.06em; }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100svh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10rem 5vw 6rem 8vw;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-eyebrow {
+    font-size: 0.65rem;
+    font-weight: 400;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+  }
+
+  .hero-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3rem, 5.5vw, 5.5rem);
+    font-weight: 300;
+    line-height: 1.1;
+    color: var(--navy);
+    margin-bottom: 1.8rem;
+    animation: fadeUp 1s ease both;
+  }
+  .hero-title em { font-style: italic; color: var(--deep-blue); }
+
+  .hero-subtitle {
+    font-size: 0.88rem;
+    font-weight: 300;
+    color: var(--text-mid);
+    line-height: 1.9;
+    max-width: 380px;
+    margin-bottom: 3rem;
+    animation: fadeUp 1s 0.2s ease both;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 1.2rem;
+    align-items: center;
+    flex-wrap: wrap;
+    animation: fadeUp 1s 0.4s ease both;
+  }
+
+  .btn-primary {
+    background: var(--navy);
+    color: var(--white);
+    padding: 1rem 2.4rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 400;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+    display: inline-block;
+  }
+  .btn-primary:hover { background: var(--deep-blue); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(42,111,168,0.3); }
+
+  .btn-outline {
+    border: 1px solid var(--sky);
+    color: var(--text-mid);
+    padding: 0.95rem 2rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 400;
+    transition: all 0.3s;
+    display: inline-block;
+  }
+  .btn-outline:hover { border-color: var(--deep-blue); color: var(--navy); background: var(--ice); }
+
+  /* Hero Right – Layered Image Cards */
+  .hero-right {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-bg-gradient {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, var(--ice) 0%, var(--pearl) 40%, var(--sky) 100%);
+  }
+
+  .hero-img-stack {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hero-card-main {
+    position: absolute;
+    width: 55%;
+    aspect-ratio: 3/4;
+    top: 12%;
+    left: 20%;
+    background: linear-gradient(145deg, var(--azure) 0%, var(--deep-blue) 100%);
+    box-shadow: var(--shadow-mid);
+    overflow: hidden;
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .hero-card-accent {
+    position: absolute;
+    width: 40%;
+    aspect-ratio: 3/4;
+    top: 25%;
+    right: 8%;
+    background: linear-gradient(145deg, var(--sky) 0%, var(--azure) 100%);
+    box-shadow: var(--shadow-soft);
+    overflow: hidden;
+    animation: float 6s 2s ease-in-out infinite;
+  }
+
+  .hero-card-small {
+    position: absolute;
+    width: 32%;
+    aspect-ratio: 4/3;
+    bottom: 15%;
+    left: 10%;
+    background: var(--gold-light);
+    box-shadow: var(--shadow-soft);
+    overflow: hidden;
+    animation: float 6s 4s ease-in-out infinite;
+  }
+
+  /* Abstract lens/camera shapes inside cards */
+  .lens {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.15;
+  }
+  .lens svg { width: 60%; height: 60%; fill: white; }
+
+  .card-label {
+    position: absolute;
+    bottom: 1rem; left: 1rem;
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.85);
+    font-family: 'Raleway', sans-serif;
+  }
+
+  .hero-stat-pill {
+    position: absolute;
+    bottom: 8%;
+    right: 5%;
+    background: var(--glass);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--glass-border);
+    padding: 1rem 1.5rem;
+    box-shadow: var(--shadow-soft);
+    text-align: center;
+    animation: fadeUp 1s 0.6s ease both;
+  }
+  .hero-stat-pill .num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--navy);
+    line-height: 1;
+  }
+  .hero-stat-pill .lbl {
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text-light);
+    margin-top: 0.3rem;
+  }
+
+  /* Diagonal decorative line */
+  .hero-line {
+    position: absolute;
+    top: 0; bottom: 0;
+    left: -2px;
+    width: 1px;
+    background: linear-gradient(to bottom, transparent, var(--sky), transparent);
+    z-index: 3;
+  }
+
+  /* ── SECTION SHARED ── */
+  section { position: relative; z-index: 1; }
+
+  .section-eyebrow {
+    font-size: 0.62rem;
+    font-weight: 400;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-bottom: 1rem;
+  }
+  .section-eyebrow::before { content: ''; display: block; width: 30px; height: 1px; background: var(--gold); }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 3.5vw, 3.2rem);
+    font-weight: 300;
+    color: var(--navy);
+    line-height: 1.2;
+  }
+  .section-title em { font-style: italic; color: var(--deep-blue); }
+
+  /* ── STATS BAR ── */
+  .stats-bar {
+    background: var(--navy);
+    padding: 2.8rem 8vw;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    text-align: center;
+  }
+  .stat-item .n {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.8rem;
+    font-weight: 300;
+    color: var(--white);
+    line-height: 1;
+  }
+  .stat-item .n span { color: var(--gold); }
+  .stat-item .l {
+    font-size: 0.62rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--sky);
+    margin-top: 0.5rem;
+  }
+
+  /* ── SERVICES ── */
+  .services {
+    padding: 8rem 8vw;
+    background: var(--white);
+  }
+
+  .services-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: end;
+    margin-bottom: 5rem;
+  }
+
+  .services-intro {
+    font-size: 0.88rem;
+    font-weight: 300;
+    color: var(--text-mid);
+    line-height: 2;
+    padding-top: 1rem;
+  }
+
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5px;
+    background: var(--ice);
+  }
+
+  .service-card {
+    background: var(--white);
+    padding: 3rem 2.5rem;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.4s, box-shadow 0.4s;
+    cursor: default;
+  }
+  .service-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, var(--ice) 0%, transparent 60%);
+    opacity: 0;
+    transition: opacity 0.4s;
+  }
+  .service-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-mid); }
+  .service-card:hover::before { opacity: 1; }
+
+  .service-icon {
+    width: 50px; height: 50px;
+    background: var(--pearl);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 2rem;
+    transition: background 0.3s;
+  }
+  .service-card:hover .service-icon { background: var(--ice); }
+  .service-icon svg { width: 22px; height: 22px; stroke: var(--deep-blue); fill: none; stroke-width: 1.5; }
+
+  .service-num {
+    position: absolute;
+    top: 2rem; right: 2rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3.5rem;
+    font-weight: 300;
+    color: var(--ice);
+    line-height: 1;
+    transition: color 0.3s;
+  }
+  .service-card:hover .service-num { color: var(--sky); }
+
+  .service-name {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem;
+    font-weight: 400;
+    color: var(--navy);
+    margin-bottom: 0.8rem;
+    letter-spacing: 0.03em;
+  }
+
+  .service-desc {
+    font-size: 0.8rem;
+    font-weight: 300;
+    color: var(--text-mid);
+    line-height: 1.9;
+    margin-bottom: 1.5rem;
+  }
+
+  .service-price {
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    color: var(--gold);
+    font-weight: 400;
+  }
+
+  /* ── PORTFOLIO ── */
+  .portfolio {
+    padding: 8rem 8vw;
+    background: var(--off-white);
+  }
+
+  .portfolio-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 4rem;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+
+  .portfolio-filters {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+
+  .filter-btn {
+    font-size: 0.65rem;
+    font-weight: 400;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text-mid);
+    border: 1px solid var(--sky);
+    background: none;
+    padding: 0.5rem 1.2rem;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-family: 'Raleway', sans-serif;
+  }
+  .filter-btn.active, .filter-btn:hover {
+    background: var(--navy);
+    color: var(--white);
+    border-color: var(--navy);
+  }
+
+  .portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: auto;
+    gap: 1rem;
+  }
+
+  .port-item {
+    overflow: hidden;
+    position: relative;
+    background: var(--ice);
+  }
+  .port-item:nth-child(1) { grid-column: span 8; grid-row: span 2; aspect-ratio: 4/3; }
+  .port-item:nth-child(2) { grid-column: span 4; aspect-ratio: 1; }
+  .port-item:nth-child(3) { grid-column: span 4; aspect-ratio: 1; }
+  .port-item:nth-child(4) { grid-column: span 4; grid-row: span 2; aspect-ratio: 3/5; }
+  .port-item:nth-child(5) { grid-column: span 8; aspect-ratio: 16/7; }
+
+  .port-inner {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  /* Unique gradient placeholders for each portfolio item */
+  .port-item:nth-child(1) .port-inner { background: linear-gradient(145deg, #c9dff5 0%, #7ab8e0 50%, #2a6fa8 100%); }
+  .port-item:nth-child(2) .port-inner { background: linear-gradient(135deg, #ddeef8 0%, #b8d8f0 100%); }
+  .port-item:nth-child(3) .port-inner { background: linear-gradient(135deg, #e8d5b0 0%, #c9a96e 100%); }
+  .port-item:nth-child(4) .port-inner { background: linear-gradient(180deg, #1a3a5c 0%, #2a6fa8 100%); }
+  .port-item:nth-child(5) .port-inner { background: linear-gradient(90deg, #b8d8f0 0%, #7ab8e0 50%, #ddeef8 100%); }
+
+  .port-label-big {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 4vw, 4rem);
+    font-weight: 300;
+    color: rgba(255,255,255,0.25);
+    letter-spacing: 0.05em;
+    text-align: center;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .port-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(26,58,92,0.85);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.4s;
+  }
+  .port-item:hover .port-overlay { opacity: 1; }
+  .port-overlay-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 300;
+    color: var(--white);
+    letter-spacing: 0.05em;
+    text-align: center;
+    margin-bottom: 0.5rem;
+  }
+  .port-overlay-sub {
+    font-size: 0.62rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--sky);
+  }
+
+  /* ── PROCESS ── */
+  .process {
+    padding: 8rem 8vw;
+    background: var(--white);
+  }
+
+  .process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    margin-top: 5rem;
+    position: relative;
+  }
+
+  .process-grid::before {
+    content: '';
+    position: absolute;
+    top: 2rem;
+    left: 10%;
+    right: 10%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--sky), transparent);
+  }
+
+  .process-step {
+    padding: 0 2rem;
+    text-align: center;
+  }
+
+  .step-circle {
+    width: 60px; height: 60px;
+    border: 1px solid var(--sky);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 2rem;
+    background: var(--white);
+    position: relative;
+    transition: all 0.3s;
+  }
+  .step-circle:hover { background: var(--navy); border-color: var(--navy); }
+  .step-circle:hover svg { stroke: var(--white) !important; }
+
+  .step-circle svg { width: 22px; height: 22px; stroke: var(--deep-blue); fill: none; stroke-width: 1.5; }
+
+  .step-num {
+    position: absolute;
+    top: -8px; right: -8px;
+    width: 20px; height: 20px;
+    background: var(--gold);
+    border-radius: 50%;
+    font-size: 0.6rem;
+    font-weight: 500;
+    color: var(--white);
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  .step-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    font-weight: 400;
+    color: var(--navy);
+    margin-bottom: 0.8rem;
+  }
+
+  .step-desc {
+    font-size: 0.78rem;
+    font-weight: 300;
+    color: var(--text-mid);
+    line-height: 1.9;
+  }
+
+  /* ── PRICING ── */
+  .pricing {
+    padding: 8rem 8vw;
+    background: var(--pearl);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .pricing::before {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, var(--ice) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .pricing-header { margin-bottom: 4rem; }
+
+  .pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+
+  .price-card {
+    background: var(--white);
+    padding: 3rem 2.5rem;
+    position: relative;
+    border: 1px solid var(--glass-border);
+    transition: transform 0.4s, box-shadow 0.4s;
+  }
+  .price-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-mid); }
+  .price-card.featured {
+    background: var(--navy);
+    border-color: var(--navy);
+  }
+
+  .featured-badge {
+    position: absolute;
+    top: -1px; left: 50%; transform: translateX(-50%);
+    background: var(--gold);
+    color: var(--white);
+    font-size: 0.58rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    padding: 0.35rem 1.2rem;
+  }
+
+  .price-plan {
+    font-size: 0.65rem;
+    font-weight: 400;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--text-light);
+    margin-bottom: 1rem;
+  }
+  .price-card.featured .price-plan { color: var(--sky); }
+
+  .price-amount {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3.5rem;
+    font-weight: 300;
+    color: var(--navy);
+    line-height: 1;
+    margin-bottom: 0.3rem;
+  }
+  .price-card.featured .price-amount { color: var(--white); }
+  .price-amount sup { font-size: 1.2rem; vertical-align: super; }
+
+  .price-session {
+    font-size: 0.72rem;
+    color: var(--text-light);
+    margin-bottom: 2.5rem;
+    font-weight: 300;
+  }
+  .price-card.featured .price-session { color: var(--sky); }
+
+  .price-divider {
+    height: 1px;
+    background: var(--ice);
+    margin-bottom: 2rem;
+  }
+  .price-card.featured .price-divider { background: rgba(255,255,255,0.1); }
+
+  .price-features {
+    list-style: none;
+    margin-bottom: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+
+  .price-features li {
+    font-size: 0.8rem;
+    font-weight: 300;
+    color: var(--text-mid);
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    line-height: 1.5;
+  }
+  .price-card.featured .price-features li { color: rgba(255,255,255,0.7); }
+  .price-features li::before {
+    content: '';
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--gold);
+    flex-shrink: 0;
+  }
+
+  .price-btn {
+    display: block;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 400;
+    border: 1px solid var(--sky);
+    color: var(--navy);
+    transition: all 0.3s;
+  }
+  .price-btn:hover { background: var(--navy); color: var(--white); border-color: var(--navy); }
+  .price-card.featured .price-btn {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--white);
+  }
+  .price-card.featured .price-btn:hover { background: #b8965a; border-color: #b8965a; }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials {
+    padding: 8rem 8vw;
+    background: var(--navy);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .testimonials::before {
+    content: '"';
+    position: absolute;
+    top: -2rem; left: 5%;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.03);
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .testimonials .section-eyebrow { color: var(--gold); }
+  .testimonials .section-eyebrow::before { background: var(--gold); }
+  .testimonials .section-title { color: var(--white); }
+
+  .testi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 4rem;
+  }
+
+  .testi-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    padding: 2.5rem;
+    position: relative;
+    transition: background 0.3s;
+  }
+  .testi-card:hover { background: rgba(255,255,255,0.09); }
+
+  .testi-stars {
+    display: flex;
+    gap: 0.3rem;
+    margin-bottom: 1.5rem;
+  }
+  .testi-stars span { color: var(--gold); font-size: 0.9rem; }
+
+  .testi-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.05rem;
+    font-weight: 300;
+    font-style: italic;
+    color: rgba(255,255,255,0.8);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+  }
+
+  .testi-author {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .testi-avatar {
+    width: 42px; height: 42px;
+    border-radius: 50%;
+    background: var(--deep-blue);
+    flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.1rem;
+    color: var(--white);
+    font-weight: 300;
+  }
+  .testi-name { font-size: 0.78rem; font-weight: 400; color: var(--white); }
+  .testi-role { font-size: 0.65rem; color: var(--sky); font-weight: 300; margin-top: 2px; }
+
+  /* ── CONTACT ── */
+  .contact {
+    padding: 8rem 8vw;
+    background: var(--white);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: start;
+  }
+
+  .contact-info-items {
+    margin-top: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1.2rem;
+  }
+
+  .contact-icon {
+    width: 42px; height: 42px;
+    background: var(--pearl);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .contact-icon svg { width: 18px; height: 18px; stroke: var(--deep-blue); fill: none; stroke-width: 1.5; }
+
+  .contact-label { font-size: 0.62rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--text-light); margin-bottom: 0.3rem; }
+  .contact-value { font-size: 0.92rem; color: var(--navy); font-weight: 300; }
+  .contact-value a { color: var(--navy); text-decoration: none; transition: color 0.3s; }
+  .contact-value a:hover { color: var(--deep-blue); }
+
+  .contact-form { display: flex; flex-direction: column; gap: 1.2rem; }
+
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+
+  .form-group { display: flex; flex-direction: column; gap: 0.5rem; }
+
+  .form-label {
+    font-size: 0.62rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text-light);
+    font-weight: 400;
+  }
+
+  .form-input, .form-select, .form-textarea {
+    border: 1px solid var(--ice);
+    background: var(--off-white);
+    padding: 0.9rem 1.2rem;
+    font-size: 0.85rem;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 300;
+    color: var(--text-dark);
+    transition: border-color 0.3s, background 0.3s;
+    outline: none;
+    appearance: none;
+    resize: none;
+    width: 100%;
+  }
+  .form-input:focus, .form-select:focus, .form-textarea:focus {
+    border-color: var(--azure);
+    background: var(--white);
+  }
+  .form-textarea { min-height: 130px; }
+
+  .form-submit {
+    background: var(--navy);
+    color: var(--white);
+    border: none;
+    padding: 1.1rem 2.5rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 400;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    align-self: flex-start;
+  }
+  .form-submit:hover { background: var(--deep-blue); transform: translateY(-2px); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy);
+    padding: 5rem 8vw 2.5rem;
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 4rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    margin-bottom: 2rem;
+  }
+
+  .footer-brand p {
+    font-size: 0.8rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.5);
+    line-height: 1.9;
+    margin-top: 1.2rem;
+    max-width: 260px;
+  }
+
+  .footer-title {
+    font-size: 0.62rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--sky);
+    margin-bottom: 1.5rem;
+  }
+
+  .footer-links { list-style: none; display: flex; flex-direction: column; gap: 0.8rem; }
+  .footer-links a {
+    font-size: 0.8rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.5);
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  .footer-links a:hover { color: var(--white); }
+
+  .footer-social { display: flex; gap: 0.8rem; margin-top: 1.5rem; }
+  .social-btn {
+    width: 36px; height: 36px;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.3s;
+    text-decoration: none;
+    cursor: pointer;
+  }
+  .social-btn svg { width: 14px; height: 14px; stroke: rgba(255,255,255,0.5); fill: none; stroke-width: 1.5; }
+  .social-btn:hover { border-color: var(--gold); }
+  .social-btn:hover svg { stroke: var(--gold); }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .footer-copy, .footer-policy {
+    font-size: 0.7rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.3);
+  }
+  .footer-policy a { color: rgba(255,255,255,0.3); text-decoration: none; }
+  .footer-policy a:hover { color: rgba(255,255,255,0.6); }
+
+  /* ── SCROLL TO TOP ── */
+  .scroll-top {
+    position: fixed;
+    bottom: 2rem; right: 2rem;
+    width: 44px; height: 44px;
+    background: var(--navy);
+    border: none;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s;
+    z-index: 500;
+  }
+  .scroll-top.visible { opacity: 1; transform: translateY(0); }
+  .scroll-top svg { width: 18px; height: 18px; stroke: var(--white); fill: none; stroke-width: 1.5; }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-12px); }
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 1024px) {
+    .hero { grid-template-columns: 1fr; min-height: auto; }
+    .hero-right { height: 50vw; min-height: 320px; }
+    .hero-left { padding: 9rem 6vw 4rem; }
+    .services-header { grid-template-columns: 1fr; gap: 1.5rem; }
+    .services-grid { grid-template-columns: repeat(2, 1fr); }
+    .pricing-grid { grid-template-columns: repeat(2, 1fr); }
+    .testi-grid { grid-template-columns: repeat(2, 1fr); }
+    .contact { grid-template-columns: 1fr; gap: 4rem; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+    .stats-bar { grid-template-columns: repeat(2, 1fr); }
+    .process-grid { grid-template-columns: repeat(2, 1fr); gap: 3rem; }
+    .process-grid::before { display: none; }
+  }
+
+  @media (max-width: 768px) {
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .hero-title { font-size: 2.5rem; }
+    .hero-right { height: 60vw; }
+    .services-grid { grid-template-columns: 1fr; }
+    .pricing-grid { grid-template-columns: 1fr; }
+    .testi-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .port-item:nth-child(1) { grid-column: span 12; }
+    .port-item:nth-child(2) { grid-column: span 6; }
+    .port-item:nth-child(3) { grid-column: span 6; }
+    .port-item:nth-child(4) { grid-column: span 12; aspect-ratio: 16/9; }
+    .port-item:nth-child(5) { grid-column: span 12; }
+    .stats-bar { grid-template-columns: repeat(2, 1fr); padding: 2rem 6vw; }
+    section, .services, .portfolio, .process, .pricing, .testimonials, .contact { padding: 5rem 6vw; }
+    footer { padding: 4rem 6vw 2rem; }
+    .process-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav id="mainNav">
+  <a href="#" class="logo" aria-label="Latha Photography Home">
+    <div class="logo-icon">
+      <svg viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+    </div>
+    <div class="logo-text">Latha Photography<span>Luxury Studio · Ambur</span></div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#pricing">Packages</a></li>
+    <li><a href="#testimonials">Stories</a></li>
+    <li><a href="#contact" class="nav-cta">Book Now</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" aria-label="Menu" role="button" tabindex="0">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Navigation">
+  <a href="#services" onclick="closeMobile()">Services</a>
+  <a href="#portfolio" onclick="closeMobile()">Portfolio</a>
+  <a href="#pricing" onclick="closeMobile()">Packages</a>
+  <a href="#testimonials" onclick="closeMobile()">Stories</a>
+  <a href="#contact" onclick="closeMobile()">Book Now</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home" aria-label="Hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow" role="text">Luxury Photography Studio</div>
+    <h1 class="hero-title">Every Frame<br>Tells a <em>Story</em><br>Worth Keeping</h1>
+    <p class="hero-subtitle">Premium photography crafted with artistry and passion. From newborn wonders to life's grandest events — we capture every precious moment with timeless elegance.</p>
+    <div class="hero-actions">
+      <a href="#portfolio" class="btn-primary">View Portfolio</a>
+      <a href="#contact" class="btn-outline">Book a Session</a>
+    </div>
+  </div>
+  <div class="hero-right" aria-hidden="true">
+    <div class="hero-bg-gradient"></div>
+    <div class="hero-img-stack">
+      <div class="hero-card-main">
+        <div class="lens">
+          <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" stroke-width="2" stroke="white" fill="none"/><circle cx="50" cy="50" r="28"/><circle cx="50" cy="50" r="10" fill="rgba(255,255,255,0.5)"/></svg>
+        </div>
+        <div class="card-label">Baby Photoshoot</div>
+      </div>
+      <div class="hero-card-accent">
+        <div class="lens">
+          <svg viewBox="0 0 100 100"><rect x="15" y="25" width="70" height="55" rx="4" stroke="white" stroke-width="2" fill="none"/><circle cx="50" cy="52" r="18"/><rect x="35" y="15" width="30" height="12" rx="3" fill="rgba(255,255,255,0.3)"/></svg>
+        </div>
+        <div class="card-label">Events</div>
+      </div>
+      <div class="hero-card-small">
+        <div class="lens">
+          <svg viewBox="0 0 100 60" style="width:80%"><path d="M10 50 Q30 10 50 30 Q70 50 90 15" stroke="#c9a96e" stroke-width="3" fill="none"/></svg>
+        </div>
+        <div class="card-label" style="color: var(--gold)">Portraits</div>
+      </div>
+    </div>
+    <div class="hero-stat-pill">
+      <div class="num">739<span style="color:var(--gold);font-size:1rem">+</span></div>
+      <div class="lbl">Happy Clients</div>
+    </div>
+    <div class="hero-line"></div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar" role="region" aria-label="Studio statistics">
+  <div class="stat-item reveal">
+    <div class="n">219<span>+</span></div>
+    <div class="l">Photo Sessions</div>
+  </div>
+  <div class="stat-item reveal">
+    <div class="n">739<span>+</span></div>
+    <div class="l">Happy Clients</div>
+  </div>
+  <div class="stat-item reveal">
+    <div class="n">8<span>+</span></div>
+    <div class="l">Years Experience</div>
+  </div>
+  <div class="stat-item reveal">
+    <div class="n">5<span>★</span></div>
+    <div class="l">Average Rating</div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services" aria-label="Photography Services">
+  <div class="services-header reveal">
+    <div>
+      <div class="section-eyebrow">What We Offer</div>
+      <h2 class="section-title">Crafted <em>Experiences</em><br>in Every Frame</h2>
+    </div>
+    <p class="services-intro">We specialize in creating art from life's most meaningful moments. Each session is thoughtfully designed to reflect your unique story through beautiful, timeless imagery.</p>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-num">01</div>
+      <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+      <h3 class="service-name">Baby & Newborn Shoots</h3>
+      <p class="service-desc">Tender, safe, and magical sessions capturing your baby's earliest days with warmth and artistry.</p>
+      <div class="service-price">Starting from ₹1,500</div>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-num">02</div>
+      <div class="service-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/></svg></div>
+      <h3 class="service-name">Event Photography</h3>
+      <p class="service-desc">Weddings, birthdays, grand openings — every milestone documented with an editorial eye.</p>
+      <div class="service-price">Custom Packages</div>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-num">03</div>
+      <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+      <h3 class="service-name">Portrait Sessions</h3>
+      <p class="service-desc">Individual, couple, and family portraits — candid authenticity meets refined composition.</p>
+      <div class="service-price">Starting from ₹2,000</div>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-num">04</div>
+      <div class="service-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+      <h3 class="service-name">Themed Photoshoots</h3>
+      <p class="service-desc">Creative, story-driven sessions with curated sets, props, and styling for unforgettable images.</p>
+      <div class="service-price">Starting from ₹3,000</div>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-num">05</div>
+      <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg></div>
+      <h3 class="service-name">Maternity & Boudoir</h3>
+      <p class="service-desc">Celebrating femininity and the beauty of motherhood with elegant, tasteful photography.</p>
+      <div class="service-price">Starting from ₹2,500</div>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-num">06</div>
+      <div class="service-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <h3 class="service-name">Commercial & Brand</h3>
+      <p class="service-desc">Product shoots and brand visuals that elevate your business with professional-grade imagery.</p>
+      <div class="service-price">Custom Quote</div>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio" id="portfolio" aria-label="Portfolio">
+  <div class="portfolio-header reveal">
+    <div>
+      <div class="section-eyebrow">Our Work</div>
+      <h2 class="section-title">Frames From <em>the Heart</em></h2>
+    </div>
+    <div class="portfolio-filters">
+      <button class="filter-btn active" onclick="setFilter(this)">All</button>
+      <button class="filter-btn" onclick="setFilter(this)">Baby</button>
+      <button class="filter-btn" onclick="setFilter(this)">Events</button>
+      <button class="filter-btn" onclick="setFilter(this)">Portraits</button>
+    </div>
+  </div>
+
+  <div class="portfolio-grid reveal">
+    <div class="port-item">
+      <div class="port-inner"><div class="port-label-big">Baby Joy</div></div>
+      <div class="port-overlay">
+        <div class="port-overlay-title">Newborn Bliss</div>
+        <div class="port-overlay-sub">Baby · Studio Session</div>
+      </div>
+    </div>
+    <div class="port-item">
+      <div class="port-inner"><div class="port-label-big">Events</div></div>
+      <div class="port-overlay">
+        <div class="port-overlay-title">Grand Opening</div>
+        <div class="port-overlay-sub">Event · Ambur 2024</div>
+      </div>
+    </div>
+    <div class="port-item">
+      <div class="port-inner"><div class="port-label-big">Portraits</div></div>
+      <div class="port-overlay">
+        <div class="port-overlay-title">Family Portrait</div>
+        <div class="port-overlay-sub">Portrait · Outdoor</div>
+      </div>
+    </div>
+    <div class="port-item">
+      <div class="port-inner"><div class="port-label-big">Moments</div></div>
+      <div class="port-overlay">
+        <div class="port-overlay-title">Boss Vibes</div>
+        <div class="port-overlay-sub">Portrait · Studio</div>
+      </div>
+    </div>
+    <div class="port-item">
+      <div class="port-inner"><div class="port-label-big">Latha Photography</div></div>
+      <div class="port-overlay">
+        <div class="port-overlay-title">Studio Showcase</div>
+        <div class="port-overlay-sub">Brand · Studio</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" aria-label="Our Process">
+  <div class="reveal" style="text-align:center; max-width: 560px; margin: 0 auto;">
+    <div class="section-eyebrow" style="justify-content:center;">How It Works</div>
+    <h2 class="section-title">A Seamless <em>Journey</em><br>from Inquiry to Album</h2>
+  </div>
+
+  <div class="process-grid">
+    <div class="process-step reveal">
+      <div class="step-circle">
+        <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+        <div class="step-num">1</div>
+      </div>
+      <h3 class="step-title">Consultation</h3>
+      <p class="step-desc">We discuss your vision, preferred themes, dates, and package to create the perfect plan for your session.</p>
+    </div>
+    <div class="process-step reveal">
+      <div class="step-circle">
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        <div class="step-num">2</div>
+      </div>
+      <h3 class="step-title">Session Day</h3>
+      <p class="step-desc">Arrive at our beautifully equipped studio or chosen outdoor location. We handle styling, props, and lighting.</p>
+    </div>
+    <div class="process-step reveal">
+      <div class="step-circle">
+        <svg viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+        <div class="step-num">3</div>
+      </div>
+      <h3 class="step-title">Expert Editing</h3>
+      <p class="step-desc">Our skilled team hand-retouches every selected image with professional color grading and editing.</p>
+    </div>
+    <div class="process-step reveal">
+      <div class="step-circle">
+        <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+        <div class="step-num">4</div>
+      </div>
+      <h3 class="step-title">Delivery & Album</h3>
+      <p class="step-desc">Receive your polished gallery digitally and, if chosen, as a premium printed album to treasure forever.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing" aria-label="Pricing Packages">
+  <div class="pricing-header reveal">
+    <div class="section-eyebrow">Packages</div>
+    <h2 class="section-title">Transparent <em>Pricing</em><br>for Every Occasion</h2>
+  </div>
+
+  <div class="pricing-grid">
+    <div class="price-card reveal">
+      <div class="price-plan">Essential</div>
+      <div class="price-amount"><sup>₹</sup>1,500</div>
+      <div class="price-session">per session</div>
+      <div class="price-divider"></div>
+      <ul class="price-features">
+        <li>1 Hour Studio Session</li>
+        <li>1 Theme Setup</li>
+        <li>15 Edited Digital Photos</li>
+        <li>Online Gallery Access</li>
+        <li>Basic Retouching</li>
+      </ul>
+      <a href="#contact" class="price-btn">Book This Plan</a>
+    </div>
+
+    <div class="price-card featured reveal">
+      <div class="featured-badge">Most Popular</div>
+      <div class="price-plan">Premium</div>
+      <div class="price-amount"><sup>₹</sup>3,000</div>
+      <div class="price-session">per session</div>
+      <div class="price-divider"></div>
+      <ul class="price-features">
+        <li>2 Hour Studio Session</li>
+        <li>3 Theme Setups</li>
+        <li>40 Edited Digital Photos</li>
+        <li>Online Gallery + USB Delivery</li>
+        <li>Advanced Retouching</li>
+        <li>Printed 5×7 Album (10 pages)</li>
+      </ul>
+      <a href="#contact" class="price-btn">Book This Plan</a>
+    </div>
+
+    <div class="price-card reveal">
+      <div class="price-plan">Luxury</div>
+      <div class="price-amount"><sup>₹</sup>6,000</div>
+      <div class="price-session">per session</div>
+      <div class="price-divider"></div>
+      <ul class="price-features">
+        <li>Half Day Studio Session</li>
+        <li>Unlimited Theme Changes</li>
+        <li>80+ Edited Digital Photos</li>
+        <li>Premium Online Gallery</li>
+        <li>Full Retouching & Color Art</li>
+        <li>Hardcover Luxury Album</li>
+        <li>Framed Prints Included</li>
+      </ul>
+      <a href="#contact" class="price-btn">Book This Plan</a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials" aria-label="Client Testimonials">
+  <div class="reveal" style="max-width: 500px;">
+    <div class="section-eyebrow">Client Stories</div>
+    <h2 class="section-title">Moments Loved<br>by <em>Many</em></h2>
+  </div>
+
+  <div class="testi-grid">
+    <div class="testi-card reveal">
+      <div class="testi-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="testi-text">The baby photoshoot was absolutely magical. The team was so gentle and patient, and our photos are now cherished memories we'll pass down for generations.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">P</div>
+        <div>
+          <div class="testi-name">Priya Ramesh</div>
+          <div class="testi-role">Baby Photoshoot Client</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testi-card reveal">
+      <div class="testi-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="testi-text">Latha Photography captured our grand opening so beautifully. Every important moment was documented with a professional finesse we didn't expect at this price point.</p>
+      <div class="testi-author">
+        <div class="testi-avatar">A</div>
+        <div>
+          <div class="testi-name">Arjun Krishnan</div>
+          <div class="testi-role">Business Event Client</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testi-card reveal">
+      <div class="testi-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+      <p class="testi-text">The themed shoot for my daughter was a dream come true. The props, lighting, and creativity were outstanding. We will definitely come back every year!</p>
+      <div class="testi-author">
+        <div class="testi-avatar">S</div>
+        <div>
+          <div class="testi-name">Sowmya Devi</div>
+          <div class="testi-role">Themed Shoot Client</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact" aria-label="Contact and Booking">
+  <div class="reveal">
+    <div class="section-eyebrow">Get in Touch</div>
+    <h2 class="section-title">Let's Create<br><em>Magic</em> Together</h2>
+    <div class="contact-info-items">
+      <div class="contact-item">
+        <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg></div>
+        <div>
+          <div class="contact-label">Phone</div>
+          <div class="contact-value"><a href="tel:6381561367">6381 561 367</a> / <a href="tel:9843601667">9843 601 667</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+        <div>
+          <div class="contact-label">Email</div>
+          <div class="contact-value"><a href="mailto:lathastudio1986@gmail.com">lathastudio1986@gmail.com</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div>
+          <div class="contact-label">Studio Address</div>
+          <div class="contact-value">Near Green Trends, Apollo Pharmacy Building,<br>First Floor, Bypass Road, Ambur</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <div>
+          <div class="contact-label">Instagram</div>
+          <div class="contact-value"><a href="https://instagram.com/latha__photography" target="_blank" rel="noopener">@latha__photography</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="contact-form reveal" role="form" aria-label="Booking Enquiry Form">
+    <form onsubmit="handleSubmit(event)" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="fname">First Name</label>
+          <input class="form-input" type="text" id="fname" name="fname" placeholder="Your name" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="lname">Last Name</label>
+          <input class="form-input" type="text" id="lname" name="lname" placeholder="Last name">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="phone">Phone Number</label>
+        <input class="form-input" type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="email">Email Address</label>
+        <input class="form-input" type="email" id="email" name="email" placeholder="your@email.com">
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="service">Service Interested In</label>
+        <select class="form-select" id="service" name="service">
+          <option value="">Select a service…</option>
+          <option>Baby & Newborn Shoot</option>
+          <option>Event Photography</option>
+          <option>Portrait Session</option>
+          <option>Themed Photoshoot</option>
+          <option>Maternity Photography</option>
+          <option>Commercial & Brand</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="message">Tell Us More</label>
+        <textarea class="form-textarea" id="message" name="message" placeholder="Preferred dates, themes, or any special requests…"></textarea>
+      </div>
+      <button type="submit" class="form-submit" id="submitBtn">Send Enquiry</button>
+    </form>
+    <div id="successMsg" style="display:none; margin-top:1.5rem; padding: 1.2rem; background: var(--ice); border-left: 3px solid var(--gold); font-size:0.85rem; color: var(--navy); font-weight: 300; line-height: 1.7;">
+      ✓ Thank you! We've received your enquiry and will get back to you within 24 hours.
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="#" class="logo" style="text-decoration:none;">
+        <div class="logo-icon"><svg viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
+        <div class="logo-text" style="color: var(--white);">Latha Photography<span style="color:var(--gold)">Luxury Studio · Ambur</span></div>
+      </a>
+      <p>Capturing life's precious moments with artistry, warmth, and an unwavering commitment to timeless elegance.</p>
+      <div class="footer-social">
+        <a class="social-btn" href="https://instagram.com/latha__photography" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a class="social-btn" href="mailto:lathastudio1986@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+        <a class="social-btn" href="tel:6381561367" aria-label="Call Us">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <div class="footer-title">Services</div>
+      <ul class="footer-links">
+        <li><a href="#services">Baby & Newborn</a></li>
+        <li><a href="#services">Event Photography</a></li>
+        <li><a href="#services">Portrait Sessions</a></li>
+        <li><a href="#services">Themed Shoots</a></li>
+        <li><a href="#services">Maternity</a></li>
+        <li><a href="#services">Commercial</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="footer-title">Studio</div>
+      <ul class="footer-links">
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#pricing">Packages</a></li>
+        <li><a href="#testimonials">Client Stories</a></li>
+        <li><a href="#contact">Book a Session</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="footer-title">Contact</div>
+      <ul class="footer-links">
+        <li><a href="tel:6381561367">6381 561 367</a></li>
+        <li><a href="tel:9843601667">9843 601 667</a></li>
+        <li><a href="mailto:lathastudio1986@gmail.com">lathastudio1986@gmail.com</a></li>
+        <li><a href="https://brand.site/Latha-photography" target="_blank">brand.site/Latha-photography</a></li>
+        <li><a href="#">Bypass Road, Ambur</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2024 Latha Photography. All rights reserved.</div>
+    <div class="footer-policy">
+      <a href="#">Privacy Policy</a> &nbsp;·&nbsp;
+      <a href="#">Terms of Service</a>
+    </div>
+  </div>
+</footer>
+
+<!-- SCROLL TO TOP -->
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<script>
+  // NAV SCROLL
+  const nav = document.getElementById('mainNav');
+  const scrollTopBtn = document.getElementById('scrollTop');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+    scrollTopBtn.classList.toggle('visible', window.scrollY > 500);
+  });
+
+  // HAMBURGER
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+  });
+  hamburger.addEventListener('keydown', e => { if(e.key === 'Enter') hamburger.click(); });
+  function closeMobile() {
+    hamburger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+  }
+
+  // REVEAL ON SCROLL
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        entry.target.style.transitionDelay = (i * 0.07) + 's';
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  reveals.forEach(el => observer.observe(el));
+
+  // FILTER BUTTONS (UI only)
+  function setFilter(btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  }
+
+  // FORM SUBMIT
+  function handleSubmit(e) {
+    e.preventDefault();
+    const btn = document.getElementById('submitBtn');
+    btn.textContent = 'Sending…';
+    btn.disabled = true;
+    setTimeout(() => {
+      document.getElementById('successMsg').style.display = 'block';
+      btn.style.display = 'none';
+      e.target.querySelectorAll('input, select, textarea').forEach(el => el.value = '');
+    }, 1200);
+  }
+</script>
+</body>
+</html>
